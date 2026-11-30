@@ -7,19 +7,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1330);--ink:light-dark(#1b1a22,#eef0f8);--soft:light-dark(#55546a,#b9bdd6);--lapis:light-dark(#1d3a8a,#9fb6ff);--red:light-dark(#b3261e,#ff8a80);--gold:#c9a227;--card:light-dark(#f4f6fc,#141c40);--line:light-dark(#dfe3f0,#26306a)}
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f1,#16130e);--ink:light-dark(#2b2620,#f1ead9);--soft:light-dark(#655b4f,#c9bfa9);--lapis:light-dark(#7a5d1c,#dcbd72);--red:light-dark(#8a3a33,#e8a89f);--gold:#c9a84f;--card:light-dark(#f4eddd,#211c15);--line:light-dark(#e6dcc6,#3a3226)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Source Sans 3',system-ui,sans-serif;overflow-x:clip}
-.hero{background:#1d3a8a;color:#fff;position:relative;overflow:hidden}
+.hero{background:radial-gradient(ellipse at 70% 40%,light-dark(#fff7df,#3a2f1a) 0,light-dark(#f3e8cc,#1f1a12) 70%);color:var(--ink);position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
 .hero-in{max-width:760px;margin:0 auto;padding:28px max(5vw,18px) 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:end}
 .hero h1{font-family:Cinzel,serif;font-weight:700;font-size:clamp(30px,6vw,46px);line-height:1.05;margin:0 0 8px;text-wrap:balance}
-.hero p{margin:0 0 6px;color:#dfe6ff}
-.hero .verse{font-style:italic;color:#f1d98a;margin-bottom:26px}
+.hero p{margin:0 0 6px;color:var(--soft)}
+.hero .verse{font-style:italic;color:var(--lapis);margin-bottom:26px}
 .hero svg{width:100%;height:auto;display:block}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 nav .row{max-width:760px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,14px)}
 nav a{flex:none;text-decoration:none;color:var(--lapis);font-weight:600;padding:10px 16px;border:1px solid var(--line);border-radius:22px 22px 8px 8px;min-height:44px;display:flex;align-items:center}
-nav a[aria-current=page]{background:var(--lapis);color:var(--bg);border-color:var(--lapis)}
+nav a[aria-current=page]{background:var(--card);color:var(--ink);border-color:var(--gold)}
 nav a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 main{max-width:760px;margin:0 auto;padding:26px max(5vw,18px) 40px}
 section[hidden]{display:none}
@@ -32,7 +32,7 @@ p{margin:0 0 12px;text-wrap:pretty}
 .steps{list-style:none;margin:16px 0;padding:0;counter-reset:s}
 .steps li{counter-increment:s;position:relative;padding:0 0 18px 58px;border-left:2px solid var(--line);margin-left:20px}
 .steps li:last-child{border-color:transparent}
-.steps li::before{content:counter(s);position:absolute;left:-21px;top:-2px;width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;font-family:Cinzel,serif;font-weight:700;display:grid;place-items:center}
+.steps li::before{content:counter(s);position:absolute;left:-21px;top:-2px;width:40px;height:40px;border-radius:50%;background:var(--card);border:1px solid var(--gold);color:var(--lapis);font-family:Cinzel,serif;font-weight:700;display:grid;place-items:center}
 .steps b{display:block;font-size:19px;margin-bottom:2px}
 .prayer{border-left:3px solid var(--gold);padding:4px 0 4px 16px;margin:10px 0 22px}
 .prayer h3{margin-top:0;font-family:Cinzel,serif;color:var(--red);font-size:18px}
@@ -45,16 +45,20 @@ input,select,textarea{font:inherit;font-size:16px;padding:11px 12px;border:1px s
 textarea{min-height:90px;resize:vertical}
 .check{display:flex;gap:10px;align-items:flex-start;font-weight:400}.check input{width:22px;min-height:22px;margin-top:3px;flex:none}
 .btns{display:flex;flex-wrap:wrap;gap:10px}
-button,.btn{font:inherit;font-weight:700;min-height:44px;padding:10px 18px;border-radius:10px;border:0;background:var(--red);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+button,.btn{font:inherit;font-weight:700;min-height:44px;padding:10px 18px;border-radius:10px;border:0;background:var(--lapis);color:var(--bg);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
 button.ghost,.btn.ghost{background:transparent;color:var(--lapis);border:1px solid var(--lapis)}
 .out{display:none;white-space:pre-wrap;background:var(--card);border:1px dashed var(--lapis);border-radius:10px;padding:12px;font-size:15px}
 .note{font-size:14px;color:var(--soft)}
 .mail{font-weight:700;color:var(--lapis);overflow-wrap:anywhere}
 footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
-footer div{max-width:760px;margin:0 auto;padding:18px max(5vw,18px) 30px}
+footer div{max-width:760px;margin:0 auto;padding:18px max(5vw,18px) 80px}
 a{color:var(--lapis)}
 @media(max-width:600px){.hero-in{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:340px;margin:0 auto}.hero .verse{margin-bottom:10px}}
-@media(prefers-reduced-motion:no-preference){.glow{animation:g 4s ease-in-out infinite alternate}@keyframes g{from{opacity:.55}to{opacity:1}}}
+@media(prefers-reduced-motion:no-preference){.glow{animation:g 5s ease-in-out infinite alternate}@keyframes g{from{opacity:.6}to{opacity:1}}}
+.music{position:fixed;right:14px;bottom:14px;z-index:9;display:flex;gap:8px;align-items:center;background:var(--card);color:var(--ink);border:1px solid var(--gold);border-radius:24px;padding:8px 14px;min-height:44px;font-weight:600;font-size:15px;box-shadow:0 4px 18px rgba(60,40,10,.12)}
+.music svg{width:18px;height:18px}
+.consol{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:18px 0}
+.consol blockquote{margin:10px 0 0;padding-left:14px;border-left:3px solid var(--gold);font-style:italic;color:var(--lapis)}
 </style>
 </head>
 <body>
@@ -65,21 +69,15 @@ a{color:var(--lapis)}
 <p>A first guide for anyone curious about the Orthodox Christian faith, in plain English.</p>
 <p class="verse">“Come and see.” John 1:46</p>
 </div>
-<svg viewBox="0 0 360 230" role="img" aria-label="An Orthodox church with golden domes at dusk beside the docks">
-<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d3a8a"/><stop offset="1" stop-color="#3b5bc4"/></linearGradient><linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4d77a"/><stop offset=".6" stop-color="#c9a227"/><stop offset="1" stop-color="#8f7016"/></linearGradient><g id="st"><path d="M0-4L1 -1 4 0 1 1 0 4-1 1-4 0-1-1z" fill="#f1d98a"/></g><g id="cr"><rect x="-1.5" y="-14" width="3" height="16" fill="#f1d98a"/><rect x="-5" y="-11" width="10" height="2" fill="#f1d98a"/><rect x="-3.5" y="-3" width="7" height="2" fill="#f1d98a" transform="rotate(-18)"/></g></defs>
-<rect width="360" height="230" fill="url(#sky)"/>
-<use href="#st" x="40" y="30"/><use href="#st" x="300" y="22"/><use href="#st" x="330" y="70"/><use href="#st" x="70" y="80"/><use href="#st" x="250" y="48"/>
-<rect x="0" y="196" width="360" height="34" fill="#13296a"/>
-<path d="M0 204h360M20 214h90M200 216h120" stroke="#5f7fd8" stroke-width="2" opacity=".6"/>
-<rect x="120" y="110" width="120" height="86" fill="#f3efe4"/><rect x="120" y="110" width="120" height="8" fill="#d9d1bd"/>
-<rect x="88" y="138" width="34" height="58" fill="#e7e1d1"/><rect x="238" y="138" width="34" height="58" fill="#e7e1d1"/>
-<path d="M140 110a40 40 0 0 1 80 0z" fill="url(#gd)"/><rect x="176" y="56" width="8" height="16" fill="#e7e1d1"/><path d="M164 74a16 18 0 0 1 32 0z" fill="url(#gd)" transform="translate(0 -2)"/>
-<use href="#cr" x="180" y="56"/>
-<path d="M92 138a13 15 0 0 1 26 0z" fill="url(#gd)"/><use href="#cr" x="105" y="124"/>
-<path d="M242 138a13 15 0 0 1 26 0z" fill="url(#gd)"/><use href="#cr" x="255" y="124"/>
-<path d="M166 196v-34a14 14 0 0 1 28 0v34z" class="glow" fill="#ffd56b"/>
-<rect x="134" y="134" width="12" height="20" rx="6" class="glow" fill="#ffd56b"/><rect x="214" y="134" width="12" height="20" rx="6" class="glow" fill="#ffd56b"/>
-<path d="M0 230v-20q90-8 180 0t180 0v20z" fill="#0e1f55" opacity=".8"/>
+<svg viewBox="0 0 360 240" role="img" aria-label="A hanging oil lamp glowing softly in front of a church">
+<defs><radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff2c4" stop-opacity=".95"/><stop offset=".45" stop-color="#f6d98a" stop-opacity=".45"/><stop offset="1" stop-color="#f6d98a" stop-opacity="0"/></radialGradient><linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9b45a"/><stop offset="1" stop-color="#9a7a2e"/></linearGradient></defs>
+<g fill="none" stroke="#c9a84f" stroke-width="1.6" opacity=".55"><path d="M70 236V150h220v86M70 150l110-40 110 40"/><path d="M150 112a30 30 0 0 1 60 0"/><path d="M180 82v-24M172 66h16M168 74h24"/><path d="M160 236v-40a20 20 0 0 1 40 0v40"/><path d="M100 236v-50M260 236v-50"/></g>
+<circle class="glow" cx="180" cy="150" r="78" fill="url(#halo)"/>
+<path d="M180 0v108" stroke="#9a7a2e" stroke-width="1.4"/><path d="M165 108h30" stroke="#9a7a2e" stroke-width="1.4"/><path d="M165 108l-5 10M195 108l5 10" stroke="#9a7a2e" stroke-width="1.4"/>
+<path d="M158 118h44l-6 30a16 10 0 0 1-32 0z" fill="url(#gl)"/>
+<path d="M164 122h32l-4 22a12 7 0 0 1-24 0z" fill="#a8302a" opacity=".85"/>
+<path class="glow" d="M180 112c-5 8-5 13 0 17 5-4 5-9 0-17z" fill="#ffd977"/>
+<path d="M180 150v12" stroke="#9a7a2e" stroke-width="1.4"/><circle cx="180" cy="164" r="2.5" fill="#9a7a2e"/>
 </svg>
 </div>
 </header>
@@ -93,6 +91,9 @@ a{color:var(--lapis)}
 <p>Many people in London are discovering it for the first time. Some found it online, some through a friend, some by walking into a service and staying. If that is you, this little guide is for you.</p>
 <div class="card"><h3 style="margin-top:0">What you will find here</h3>
 <p><a href="#liturgy">My first Liturgy</a>: what happens, and what to do.<br><a href="#prayers">Prayers</a>: the few prayers every Orthodox Christian knows.<br><a href="#baptism">Steps to Baptism</a>: how a person becomes Orthodox.<br><a href="#interest">Stay in touch</a>: hear about an English-language community in East London.</p></div>
+<div class="consol"><h3 style="margin-top:0">If you are carrying something heavy</h3>
+<p>Many people come to church carrying grief, worry or loneliness. You do not need answers, or the right words. You can stand quietly at the back, light a candle for someone you love, and simply be there. A priest will gladly listen. You can come as you are.</p>
+<blockquote>“Come unto me, all ye that labour and are heavy laden, and I will give you rest.” Matthew 11:28</blockquote></div>
 <p>Take your time. Nobody will rush you. The Church has been waiting for you for two thousand years.</p>
 </section>
 
@@ -156,7 +157,9 @@ a{color:var(--lapis)}
 </div>
 </section>
 </main>
-<footer><div>An independent lay initiative by Marius Alexandru Ostafe, London. It is not an official publication of the Archdiocese of Thyateira and Great Britain. For teaching and guidance, always speak to an Orthodox priest.</div></footer>
+<audio id="chant" loop preload="none"><source src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Apolytikion_tis_Pentikostis_arranged_and_performed_by_David_W_Solomons.ogg" type="audio/ogg"><source src="https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0b/Apolytikion_tis_Pentikostis_arranged_and_performed_by_David_W_Solomons.ogg/Apolytikion_tis_Pentikostis_arranged_and_performed_by_David_W_Solomons.ogg.mp3" type="audio/mpeg"></audio>
+<button type="button" class="music" id="mus" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="18" r="3" fill="currentColor"/><circle cx="17" cy="16" r="3" fill="currentColor"/></svg><span id="muslbl">Play soft chant</span></button>
+<footer><div>An independent lay initiative by Marius Alexandru Ostafe, London. It is not an official publication of the Archdiocese of Thyateira and Great Britain. For teaching and guidance, always speak to an Orthodox priest.<br>Music: Apolytikion of Pentecost, Byzantine chant arranged and performed by David W. Solomons, <a href="https://commons.wikimedia.org/wiki/File:Apolytikion_tis_Pentikostis_arranged_and_performed_by_David_W_Solomons.ogg">via Wikimedia Commons</a>, licensed CC BY-SA 3.0.</div></footer>
 <script>
 {
 const secs=[...document.querySelectorAll('main section')];
@@ -172,6 +175,14 @@ text='Hello,\n\nI would like to hear about an English-language Orthodox communit
 out.textContent=text;out.style.display='block';done.hidden=false;
 mail.href='mailto:ostafe.m.alex@gmail.com?subject='+encodeURIComponent('Orthodox East London: interest')+'&body='+encodeURIComponent(text);
 done.scrollIntoView({behavior:'smooth',block:'start'})});
+const au=document.getElementById('chant'),mb=document.getElementById('mus'),ml=document.getElementById('muslbl');au.volume=0.22;
+let off=false;try{off=localStorage.getItem('oel-mute')==='1'}catch(x){}
+const setUI=()=>{const on=!au.paused;mb.setAttribute('aria-pressed',on?'true':'false');ml.textContent=on?'Pause chant':'Play soft chant'};
+const play=()=>{au.play().then(setUI).catch(setUI)};
+mb.addEventListener('click',e=>{e.stopPropagation();if(au.paused){off=false;try{localStorage.setItem('oel-mute','0')}catch(x){}play()}else{au.pause();off=true;try{localStorage.setItem('oel-mute','1')}catch(x){}setUI()}});
+const first=e=>{document.removeEventListener('pointerdown',first);document.removeEventListener('keydown',first);if(e.target.closest&&e.target.closest('#mus'))return;if(!off&&au.paused)play()};
+document.addEventListener('pointerdown',first);document.addEventListener('keydown',first);
+au.addEventListener('pause',setUI);au.addEventListener('play',setUI);
 document.getElementById('cp').addEventListener('click',async()=>{const m=document.getElementById('cpmsg');try{await navigator.clipboard.writeText('To: ostafe.m.alex@gmail.com\nSubject: Orthodox East London: interest\n\n'+text);m.textContent='Copied. Paste it into a new email.'}catch(x){m.textContent='Copy is not available here. Please select the message above and copy it.'}});
 }
 </script>
